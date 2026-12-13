@@ -1,4 +1,4 @@
-# FxBox 1.25
+# FxBox 1.26
 realtime multi loop processor editor for the Amiga range of computers m68k-amigaos >= 1.3
 
 ![fxbox](https://github.com/marc365/FxBox/raw/master/fxbox.png)
@@ -18,7 +18,7 @@ mp2, mp3 files and Octamed modules.
 
   Realtime processing works best on accelerated machines.
 
-  Requires at least 1M ram, and supports up to 2G.
+  Requires at least 1.5M ram, and supports up to 2G.
 
   Written in AMOS BASIC and compiled with ![AMOS Professional 365](https://github.com/marc365/AMOS-Professional-365).
 
